@@ -2,8 +2,8 @@
 VERSION = 7
 PATCHLEVEL = 3
 SUBLEVEL = 11
-EXTRAVERSION = -lqx1
-NAME = Channeling Inner Peace for Peak Performance
+EXTRAVERSION = -zz1
+NAME = Baby Opossum Posse
 
 # *DOCUMENTATION*
 # To see a list of typical targets execute "make help"
